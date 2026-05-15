@@ -1,0 +1,8 @@
+# Runtime dependencies
+customtkinter
+pyperclip
+
+# Development dependencies
+pytest>=7.0
+ruff>=0.1.0
+mypy>=1.0.0
